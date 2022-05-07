@@ -25,7 +25,7 @@ case TASK_WAIT_PVS:
 }
 ```
 
-This means that monster will just wait until player is in its PVS (Possible Visible Set) and never do anything else. As a simple fix we can rewrite the condition:
+This means that monster will just wait until player is in its PVS (Possible Visible Set). As a simple fix we can rewrite the condition:
 
 ```diff
 - if (!FNullEnt(FIND_CLIENT_IN_PVS(edict())))
