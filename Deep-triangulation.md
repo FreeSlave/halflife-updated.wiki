@@ -1,6 +1,6 @@
 # Introduction
 
-In this tutorial we'll look at the possible improvement of monster's path finding without relying on node graph. The following code was written during the [Field Intensity](https://www.moddb.com/mods/field-intensity) development. For the sake of example we'll modify [halflife-updated](https://github.com/SamVanheer/halflife-updated) project, but the patches can also be applied to the vanilla HLSDK with minimal changes.
+In this tutorial we'll look at the possible improvement of monster's path finding without relying on node graph. The following code was written during the [Field Intensity](https://www.moddb.com/mods/field-intensity) development. For the sake of example we'll modify [halflife-updated](https://github.com/SamVanheer/halflife-updated) project, but the patches can also be applied to the vanilla HLSDK with minimal changes. You can find all changes in the [tridepth branch](https://github.com/FreeSlave/halflife-updated/tree/tridepth) of my halflife-updated fork.
 
 ## Path finding in the original Half-Life
 
