@@ -4,7 +4,7 @@ If a monster fails to perform its AI schedule at some point it usually starts a 
 
 ```cpp
 Task_t tlFail[] =
-	{
+{
 		{TASK_STOP_MOVING, 0},
 		{TASK_SET_ACTIVITY, (float)ACT_IDLE},
 		{TASK_WAIT, (float)2},
