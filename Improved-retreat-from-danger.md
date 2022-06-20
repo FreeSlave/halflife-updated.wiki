@@ -125,3 +125,5 @@ break;
 ```
 
 Monsters will still prefer nodes with cover, but if they can't find one they would just run to some node away from the danger.
+
+[Patch](https://github.com/FreeSlave/halflife-updated/commit/82c94627030b3973584b27afefab9327e55dcc0b)
