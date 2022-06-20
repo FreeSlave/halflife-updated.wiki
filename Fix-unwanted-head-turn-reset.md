@@ -1,4 +1,4 @@
-In Half-Life talk monster might stop looking at their talk target (be it a player or other monster) during the speech. Let's search for the root of the issue. 
+Talk monster (scientist or security guard) may stop looking at their talk target during the speech. E.g you might noticed scientists stop looking at you as a player, even though they still have much to say. Let's search for the root of the issue. 
 
 Take a look at [code choosing the idle schedule for talkmonster](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/talkmonster.cpp#L1267)
 
