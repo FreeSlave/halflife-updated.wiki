@@ -59,7 +59,7 @@ else
 }
 ```
 
-But when `TASK_WAIT` is completed, the schedule proceeds to `TASK_TLK_HEADRESET` which resets the talk monster and common code above falls into another branch resetting the head bone controller. At this point the `m_hTalkTarget` for monster is lost and any other task will not account be able to make a monster turn their head to the talk target as there's none.
+But when `TASK_WAIT` is completed, the schedule proceeds to `TASK_TLK_HEADRESET` which resets the talk monster and common code above falls into another branch resetting the head bone controller. At this point the `m_hTalkTarget` for monster is lost and any other task will not be able to make a monster turn their head to the talk target as there's none.
 
 Yay, we've got to the root of evil! What can we do about that? As a simple fix you can go to the `TASK_TLK_HEADRESET` implementation and apply this modification:
 
