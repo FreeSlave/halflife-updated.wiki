@@ -14,7 +14,7 @@ if (speed > 50)
 }
 ```
 
-It's a part of a mechanism that makes ally monsters move away when a player tries to push these bothersome Black Mesa employees out of the way. This particular line sets the monster's ideal yaw to face the player. Then it's supposed to be used in `TASK_MOVE_AWAY_PATH` task to [the opposite direction from a player](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/talkmonster.cpp#L441).
+It's a part of a mechanism that makes ally monsters move away when a player tries to push these bothersome Black Mesa employees out of the way. This particular line sets the monster's ideal yaw to face the player. Then it's supposed to be used in `TASK_MOVE_AWAY_PATH` task to find [the opposite direction from a player](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/talkmonster.cpp#L441).
 
 ```cpp
 Vector dir = pev->angles;
