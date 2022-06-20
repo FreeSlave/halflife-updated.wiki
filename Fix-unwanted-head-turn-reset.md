@@ -46,7 +46,7 @@ case TASK_TLK_HEADRESET:
 
 Also notice the `TASK_WAIT` which makes the monster to wait 2 seconds before performing the head reset, just playing the idle animation.
 
-Now imagine the situation when the monster gets something to speak to other npc or a player during these 2 seconds. The monster get talk target, but schedule continues performing as usual. There's a [common code](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/talkmonster.cpp#L594) for talkmonster's tasks to check if monster has a talk target and turn the head to them, and `TASK_WAIT` falls here too.
+Now imagine the situation when the monster gets something to say to other npc or a player during these 2 seconds. The monster gets talk target, but schedule continues performing as usual. There's a [common code](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/talkmonster.cpp#L594) for talkmonster's tasks to check if monster has a talk target and turn the head to them, and `TASK_WAIT` falls here too.
 
 ```cpp
 if (IsTalking() && m_hTalkTarget != NULL)
