@@ -11,7 +11,7 @@ else
 	return slIdleStand;
 ```
 
-If monster talks then `slTlkIdleEyecontact` is chosen and everything is okay, as `TASK_TLK_EYECONTACT` (which is part of the schedule) constantly makes a monster to turn the head to its talk target. Otherwise `slIdleStand` is chosen. Scientist code [checks for that schedule](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/scientist.cpp#L874) and leads to choosing the `slIdleSciStand` instead.
+If monster is currently talking then `slTlkIdleEyecontact` is chosen and everything is okay, as `TASK_TLK_EYECONTACT` (which is part of the schedule) constantly makes a monster to turn the head to its talk target. Otherwise `slIdleStand` is chosen. Scientist code [checks for that schedule](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/scientist.cpp#L874) and leads to choosing the `slIdleSciStand` instead.
 
 ```cpp
 psched = CTalkMonster::GetScheduleOfType(Type);
