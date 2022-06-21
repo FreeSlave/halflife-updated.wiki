@@ -1,4 +1,4 @@
-## The problem
+## The Problem
 
 Sometimes a monster may end up facing the wrong direction in `scripted_sequence`.
 
