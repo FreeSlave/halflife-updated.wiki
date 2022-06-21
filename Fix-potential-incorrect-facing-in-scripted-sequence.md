@@ -47,3 +47,5 @@ if (speed > 50)
 ```
 
 This way the monster's ideal yaw will be changed only if its current schedule is interruptible by `bits_COND_CLIENT_PUSH` condition.
+
+[Patch](https://github.com/FreeSlave/halflife-updated/commit/f4a8c290881105398db1f86cb7731a3662cf8c3d)
