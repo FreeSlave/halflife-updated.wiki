@@ -1,8 +1,12 @@
+## The problem
+
 Sometimes a monster may end up facing the wrong direction in `scripted_sequence`.
 
 <img src="https://user-images.githubusercontent.com/5596503/174591784-2f7fdca0-08a5-4d13-a05c-c3500915e65e.png" width=50% height=50%>
 
 This fella wanted to press a button but he missed!
+
+## The Research
 
 Without hussle I'll present you the [line](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/talkmonster.cpp#L871) to blame. It's in the `CTalkMonster::Touch` method in `dlls/talkmonster.cpp`
 
@@ -25,7 +29,9 @@ Discussing the horrorness of this hack is not a part of the tutorial, so let's m
 
 If player tries to push a monster during his scripted animation the ideal yaw gets changed and `TASK_FACE_IDEAL` (which is part of [script schedule](https://github.com/FreeSlave/halflife-updated/blob/master/dlls/defaultai.cpp#L730)) makes monster to start facing another direction.
 
-To fix this we need to be more careful with modifying the ideal yaw. In `CTalkMonster::Touch` apply this patch:
+## The Solution
+
+To fix this issue we need to be more careful with modifying the ideal yaw. In `CTalkMonster::Touch` apply this patch:
 
 ```diff
 if (speed > 50)
