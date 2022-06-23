@@ -151,6 +151,8 @@ This way saves that were made on the maps `chapter1_map1`, `chapter1_map2`, etc,
 
 Note that the order in the list is important: the first found entry will be used to choose the save title. So if you have maps `map1` and `map10` the chapter title for `map1` will be used as the chapter title for `map10` as they the share the same prefix.
 
+[Patch](https://github.com/SamVanheer/halflife-updated/commit/0afc81c0f77c51b56f7cb361984802adefd60d57)
+
 ## Credits
 
 Thanks to [a1batross](https://github.com/a1batross) for pointing out this trick.
