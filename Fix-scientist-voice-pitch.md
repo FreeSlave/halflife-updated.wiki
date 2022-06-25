@@ -4,7 +4,7 @@ Scientists in Half-Life have 4 different heads: *Glasses*, *Einstein*, *Luther* 
 
 ## The Problem
 
-If scientist's head is randomized, the scientist may get the incorrect voice pitch.
+If scientist's head is random, the scientist may get the incorrect voice pitch.
 
 ## The Research
 
