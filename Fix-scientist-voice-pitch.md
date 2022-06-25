@@ -23,7 +23,7 @@ if (pev->body == -1)
 }
 ```
 
-before the `Precache` call, at the start of the `Spawn` function.
+before the `Precache` call, at the start of the `Spawn` function. This way we ensure that the scientist head is known when `TalkInit` is called. 
 
 ## Appendix
 
