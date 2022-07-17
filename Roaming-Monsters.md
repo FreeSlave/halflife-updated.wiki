@@ -267,7 +267,7 @@ These definitions are from `svencoop.fgd` and we implemented the feature to be c
 
 ## Testing
 
-Make a map, place some nodes (`info_node`) and security guards on it (`monster_barney`). First, let's test the global free roaming. Open `worldspawn` properties (called `Map properties` in some editors) and set `Roaming monsters` to `Yes`. Compile the map and run in the game. Monsters will walk go between nodes.
+Make a map, place some nodes (`info_node`) and some monsters (for testing purposes they should be *prisoners* or ally to the player, or you put them behind the glass wall to observe). First, let's test the global free roaming. Open `worldspawn` properties (called `Map properties` in some editors) and set `Roaming monsters` to `Yes`. Compile the map and run in the game. Monsters will walk go between nodes.
 
 Then, let's set some monsters to never roam. Open some monster's properties and set `Monster Roaming` to `Never`. This time all monsters except for those you specifically set not to roam will walk between nodes.
 
