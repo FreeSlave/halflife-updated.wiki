@@ -1,6 +1,6 @@
 ## Introduction
 
-Sometimes a mod author wants a monster just to roam in the area, simulating some action, instead of just standing at the spot. **Sven Co-op** introduced a concept of *roaming monsters*. Monsters with `freeroam` parameter set to `Always` will freely roam between graph nodes on the map. There's also a global parameter for `worldspawn` to make all monsters *freeroam* by default.
+Sometimes a mod author wants a monster to roam in the area, simulating some action, instead of just standing at the spot. **Sven Co-op** introduced a concept of *roaming monsters*. Monsters with `freeroam` parameter set to `Always` will freely roam between graph nodes on the map. There's also a global parameter for `worldspawn` to make all monsters *freeroam* by default.
 
 In this tutorial we'll implement this feature in Half-Life SDK.
 
