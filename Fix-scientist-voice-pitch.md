@@ -2,6 +2,8 @@
 
 Scientists in Half-Life have 4 different heads: *Glasses*, *Einstein*, *Luther* and *Slick*. The voice pitch of the scientist depends on the head. E.g. the *Glasses* one has a bit higher pitch, while *Luther* speaks in a bit lower pitch.
 
+Note: the fix was merged into [halflife-updated](https://github.com/SamVanheer/halflife-updated). If your project is based on halflife-updated, then merge/rebase upon the main repository.
+
 ## The Problem
 
 If scientist's head is random, the scientist may get the incorrect voice pitch.
